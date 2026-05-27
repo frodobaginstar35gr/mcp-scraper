@@ -1,0 +1,15 @@
+{
+  "name": "mcp-scraper",
+  "version": "1.0.0",
+  "description": "MCP tool that gives Claude browser scraping capabilities via Playwright",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "install-browsers": "playwright install chromium"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "playwright": "^1.48.0"
+  }
+}
